@@ -7,7 +7,7 @@ if (process.argv.length < 3) {
 
 const password = process.argv[2]
 
-const url = `mongodb+srv://okkosalevaara_db_user:${password}@cluster0.tdgj7f9.mongodb.net/noteApp`
+const url = `mongodb+srv://fullstack:${password}@cluster0.tdgj7f9.mongodb.net/noteApp?retryWrites=true&w=majority&appName=Cluster0`
 
 mongoose.set('strictQuery', false)
 
