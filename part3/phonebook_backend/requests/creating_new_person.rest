@@ -3,5 +3,13 @@ Content-Type: application/json
 
 {
     "name": "Jaakko Tarhasaari",
-    "number": "010101010010"
+    "number": "010-101010010"
 }
+
+###
+
+GET http://localhost:3001/api/persons
+
+###
+
+DELETE http://localhost:3001/api/persons/6b2283428ccd77066cea7234
